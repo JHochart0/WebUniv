@@ -205,7 +205,7 @@ export const realisationsData = [
             "Les visiteurs peuvent découvrir les services proposés, consulter les photographies, retrouver les partenaires de Canina Lingua et contacter directement l'éducateur grâce à un formulaire pensé pour faciliter leurs démarches.\n\n" +
             "De son côté, David bénéficie de fonctionnalités personnalisées pour alimenter sa galerie photos à partir de Google Drive et valoriser ses partenaires sur la page d'accueil. L'ensemble constitue une présence numérique plus complète et cohérente avec son identité professionnelle.",
 
-        liveUrl: "https://www.caninalingua.fr"
+        liveUrl: "https://canina-lingua.fr"
     }
 
 ];
