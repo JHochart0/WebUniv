@@ -132,78 +132,41 @@ export const realisationsData = [
             "La refonte a également été l'occasion de mettre à jour la page À propos, qui retrace l'histoire de Canina Lingua de ses débuts jusqu'à aujourd'hui, et de présenter Véga, sa nouvelle associée à quatre pattes, qui l'accompagne désormais dans son activité.",
 
         objectives: [
-            "Actualiser les mentions légales et les informations administratives à la suite de l'installation de David Level en tant qu'indépendant",
-            "Remplacer un site WordPress incomplet par un site vitrine moderne, structuré et professionnel",
-            "Moderniser l'identité visuelle tout en conservant les couleurs et l'univers graphique de Canina Lingua",
-            "Présenter le parcours de David Level, sa philosophie et sa vision de la relation humain-chien",
-            "Mettre en avant sa méthode éthique et éthologique, fondée sur la compréhension des comportements, des émotions et des besoins du chien",
-            "Actualiser la page À propos avec l'histoire de l'activité, de ses débuts jusqu'à aujourd'hui, et présenter Véga, sa nouvelle associée",
-            "Présenter clairement les prestations, leurs descriptions, leurs durées et leurs tarifs",
-            "Expliquer l'importance du bilan comportemental ou du bilan chiot comme première étape de l'accompagnement",
-            "Informer les visiteurs sur la zone d'intervention à domicile autour de Boulogne-sur-Mer",
-            "Faciliter la prise de contact grâce à un formulaire intelligent et des moyens de contact directs",
-            "Permettre au client d'alimenter facilement sa galerie photos à partir de ses propres images stockées sur Google Drive",
-            "Valoriser les partenaires professionnels de Canina Lingua directement depuis la page d'accueil",
-            "Proposer une expérience de navigation adaptée aux ordinateurs, tablettes et smartphones",
-            "Structurer les contenus et les métadonnées pour travailler le référencement naturel et la visibilité locale"
+            "Remplacer l'ancien site WordPress incomplet par un site vitrine moderne et professionnel",
+            "Actualiser les informations administratives et les mentions légales de l'activité",
+            "Présenter l'approche éthique et éthologique de David Level, son parcours et ses valeurs",
+            "Mettre en valeur les prestations, leurs tarifs et les manières de travailler",
+            "Faciliter la découverte de l'activité grâce à une galerie photos, une carte d'intervention et une présentation des partenaires",
+            "Simplifier la prise de contact tout en proposant une expérience adaptée à tous les écrans"
         ],
 
         process: [
-            "Analyse de l'ancien site WordPress : contenus manquants, informations obsolètes, structure incomplète et mentions légales à actualiser",
-            "Échanges avec le client afin d'identifier ses besoins réels et de lui proposer une refonte complète plutôt qu'une simple intervention administrative",
-            "Définition de l'arborescence et de l'organisation des contenus : Accueil, À propos, Prestations & tarifs, Galerie photos, Contact et pages réglementaires",
-            "Conception d'une nouvelle identité visuelle autour des couleurs et de l'univers de Canina Lingua",
-            "Développement de l'interface sous ReactJS, avec une structure de composants réutilisables",
-            "Création d'une page d'accueil structurée autour de la présentation de David Level, de ses prestations, de sa zone d'intervention et de sa philosophie de travail",
-            "Création d'une page À propos présentant le parcours de David Level, sa formation et l'histoire de Canina Lingua, de ses débuts jusqu'à aujourd'hui",
-            "Création d'une section dédiée à Véga, nouvelle associée de David, qui l'accompagne notamment pour travailler la socialité des chiens et aider les plus stressés à gagner en sérénité",
-            "Rédaction et ajustement des contenus avec le client afin de refléter fidèlement sa vision de l'éducation canine et de la relation humain-chien",
-            "Mise en valeur du bilan chiot et du bilan comportemental comme première étape de l'accompagnement",
-            "Création d'une page Prestations & tarifs avec des cartes détaillées pour chaque service, ses caractéristiques, sa durée et son prix",
-            "Intégration d'une carte de la zone d'intervention autour de Boulogne-sur-Mer, avec possibilité de l'agrandir dans une fenêtre dédiée",
-            "Développement d'une galerie photos dynamique connectée à Google Drive, permettant de récupérer et d'afficher automatiquement les images du client",
-            "Mise en place d'une lightbox pour consulter les photographies en grand format",
-            "Intégration d'un formulaire de contact relié à Google Apps Script et RG Forms, avec enregistrement des demandes dans Google Sheets et notification par e-mail",
-            "Développement d'un système de préremplissage du sujet du message selon la prestation sélectionnée, accompagné d'un défilement automatique vers le formulaire de contact",
-            "Ajout de moyens de contact directs, des horaires d'ouverture et des liens vers les réseaux sociaux",
-            "Création d'une section partenaires sur la page d'accueil, présentée sous la forme d'un carrousel horizontal infini que l'on fait défiler à la souris ou au doigt",
-            "Ajout d'animations personnalisées au défilement pour accompagner la navigation et donner du dynamisme aux différentes sections",
-            "Adaptation de l'ensemble des pages aux ordinateurs, tablettes et smartphones grâce à des mises en page et des styles responsive",
-            "Création et mise à jour des mentions légales, de la politique de confidentialité et des conditions générales de vente",
-            "Mise en place de titres et de descriptions SEO propres à chaque page, avec une attention particulière portée au référencement local",
-            "Déploiement du site sur Cloudflare Pages"
+            "Analyse de l'ancien site WordPress et identification des besoins du client",
+            "Conception d'une nouvelle identité visuelle et organisation de l'arborescence du site",
+            "Développement complet de l'interface sous ReactJS",
+            "Création des pages de présentation, des prestations et tarifs, de la galerie photos et du contact",
+            "Intégration de fonctionnalités personnalisées : cartes interactives, galerie connectée à Google Drive et carrousel des partenaires",
+            "Développement d'un formulaire de contact avec préremplissage automatique du sujet selon la prestation sélectionnée",
+            "Adaptation responsive et optimisation des contenus et métadonnées pour le référencement local",
+            "Déploiement du site sur Cloudflare Pages et configuration du nom de domaine"
         ],
 
         features: [
-            "Site vitrine entièrement redéveloppé sous ReactJS",
-            "Identité visuelle personnalisée reprenant les couleurs de Canina Lingua",
-            "Page d'accueil présentant l'activité, les valeurs et les différents accompagnements proposés",
-            "Page À propos retraçant le parcours de David Level et l'histoire de Canina Lingua",
-            "Présentation de Véga, la nouvelle associée à quatre pattes de David",
-            "Présentation détaillée des prestations et de leurs tarifs",
-            "Mise en avant du bilan chiot et du bilan comportemental comme première étape de l'accompagnement",
+            "Site vitrine responsive avec identité visuelle personnalisée",
+            "Présentation de l'activité, du parcours de David Level et de son approche de l'éducation canine",
+            "Page Prestations & tarifs avec présentation détaillée des accompagnements et des méthodes de travail",
             "Carte interactive et agrandissable de la zone d'intervention",
-            "Galerie photos dynamique connectée à Google Drive et alimentée à partir des images du client",
-            "Consultation des photos en grand format grâce à une lightbox",
-            "Section partenaires sur la page d'accueil avec carrousel horizontal infini",
-            "Formulaire de contact connecté à RG Forms et Google Apps Script",
-            "Enregistrement des demandes de contact dans Google Sheets et notifications par e-mail",
-            "Préremplissage automatique du sujet du message selon la prestation sélectionnée",
-            "Défilement automatique vers le formulaire de contact depuis les boutons des prestations",
-            "Affichage des horaires, coordonnées et moyens de contact directs",
-            "Liens vers les réseaux sociaux du client",
-            "Animations personnalisées déclenchées au défilement",
-            "Titres et méta-descriptions spécifiques à chaque page pour le référencement naturel",
-            "Pages réglementaires : mentions légales, politique de confidentialité et conditions générales de vente",
-            "Navigation responsive sur ordinateur, tablette et mobile",
-            "Page d'erreur 404 personnalisée"
+            "Galerie photos dynamique connectée à Google Drive avec consultation en grand format",
+            "Carrousel horizontal infini dédié aux partenaires professionnels",
+            "Formulaire de contact connecté à Google Apps Script et Google Sheets, avec préremplissage du sujet selon la prestation",
+            "Animations personnalisées et métadonnées SEO propres à chaque page"
         ],
 
         result:
-            "Ce qui devait initialement être une simple mise à jour des mentions légales s'est transformé en une refonte complète du site de Canina Lingua. David Level dispose désormais d'un site vitrine moderne, structuré et adapté à son activité, qui présente clairement son approche éthique et éthologique, son parcours, ses prestations et sa zone d'intervention.\n\n" +
-            "La page À propos a également été actualisée pour raconter son activité, ses valeurs et son histoire, de ses débuts jusqu'à aujourd'hui, et pour présenter Véga, sa nouvelle associée, qui l'accompagne désormais au quotidien.\n\n" +
-            "Les visiteurs peuvent découvrir les services proposés, consulter les photographies, retrouver les partenaires de Canina Lingua et contacter directement l'éducateur grâce à un formulaire pensé pour faciliter leurs démarches.\n\n" +
-            "De son côté, David bénéficie de fonctionnalités personnalisées pour alimenter sa galerie photos à partir de Google Drive et valoriser ses partenaires sur la page d'accueil. L'ensemble constitue une présence numérique plus complète et cohérente avec son identité professionnelle.",
+            "Canina Lingua dispose désormais d'un site vitrine complet et professionnel, conçu pour refléter son identité et faciliter la découverte de son activité.\n\n" +
+            "Les visiteurs peuvent comprendre son approche de l'éducation canine, découvrir ses prestations, consulter ses photos et ses partenaires, ainsi que visualiser sa zone d'intervention.\n" +
+            "Plusieurs fonctionnalités personnalisées facilitent également la gestion des contenus et les demandes de contact.\n\n" + 
+            "Une refonte qui transforme un ancien site incomplet en un véritable support de présentation et de communication pour l'activité de David Level.",
 
         liveUrl: "https://canina-lingua.fr"
     }
