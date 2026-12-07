@@ -105,7 +105,7 @@ export const realisationsData = [
 
         liveUrl: "https://depan-auto-62.fr"
     },
-        {
+    {
         id: "caninalingua",
         title: "Canina Lingua",
         category: "Refonte de site vitrine",
